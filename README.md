@@ -8,3 +8,5 @@ Mở http://localhost:8080/lab2_1a.html (hoặc các file lab2_*.php)
 Push lên nhánh main (hoặc merge PR) để GitHub Actions tự động FTP deploy lên InfinityFree.
 
 - Feature branch: feature/add-users
+
+- Ca học: Ca 2
