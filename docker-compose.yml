@@ -1,0 +1,19 @@
+﻿services:
+  db:
+    image: mysql:8.0
+    environment:
+      MYSQL_ROOT_PASSWORD: root
+      MYSQL_DATABASE: lab02_db
+    volumes:
+      - lab02_db_data:/var/lib/mysql
+
+  web:
+    build: .
+    image: trongdat1610/de03-lab02:latest
+    ports:
+      - "8080:80"
+    depends_on:
+      - db
+
+volumes:
+  lab02_db_data:
